@@ -1,0 +1,6 @@
+.vs/
+**/bin/
+**/obj/
+**/app.publish/
+*.user
+*.suo
